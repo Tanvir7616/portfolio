@@ -1,0 +1,53 @@
+.head{
+    text-align: center;
+    padding: 5px;
+    
+}
+
+.profile{
+    height: 150px;
+    width: 150px;
+
+    border-radius: 50%;
+    border: 10px solid black;
+    object-fit: cover;
+    background-color: lightblue;
+
+
+}
+.about{
+    text-align: center;
+}
+#hr{
+    margin: auto;
+}
+.skill li{
+    margin: 5px;
+    padding: 10px;
+    background-color: darkgray;
+    color: black;
+    font-weight: bold;
+}
+.btn{
+    text-align: center;
+    width: 200px;
+    height: 50px;
+    border-radius: 15%;
+    background-color: springgreen;
+    font-weight: bolder;
+}
+.button{
+    text-align: center;
+   
+}
+.skill{
+    text-align: center;
+}
+.foot{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+}
+
